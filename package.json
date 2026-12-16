@@ -47,7 +47,7 @@
     "@types/node": "^25.5.0",
     "@typescript-eslint/eslint-plugin": "^8.57.0",
     "@typescript-eslint/parser": "^8.57.0",
-    "@vitest/coverage-v8": "^4.1.0",
+    "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^8.57.1",
     "eslint-plugin-vitest": "^0.5.4",
     "fast-check": "^4.3.0",
@@ -55,10 +55,10 @@
     "knip": "^6.1.0",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.0"
+    "vitest": "^4.1.12"
   },
   "dependencies": {
-    "@browserbasehq/stagehand": "^3.2.0",
+    "@browserbasehq/stagehand": "^4.5.0",
     "ajv": "^8.18.0",
     "ajv-draft-04": "^1.0.0",
     "ajv-formats": "^3.0.1",
